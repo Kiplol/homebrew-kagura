@@ -1,8 +1,8 @@
 class Kagura < Formula
   desc "Terminal music player for Navidrome with a dancing DJ visualizer"
   homepage "https://github.com/Kiplol/kagura"
-  url "https://github.com/Kiplol/kagura/archive/refs/tags/v0.1.5.tar.gz"
-  sha256 "136a2fe690839de3982715010784076c74feb82f880871449ac0a85778eb1dbf"
+  url "https://github.com/Kiplol/kagura/archive/refs/tags/v0.1.6.tar.gz"
+  sha256 "7c824834335ebac48dd6113039419891ae45d35493d5feb8aeb666e1dd3c4b9d"
   license "MIT"
   head "https://github.com/Kiplol/kagura.git", branch: "main"
 
